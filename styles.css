@@ -22,3 +22,7 @@
   --bs-font-weight-bold: 600;
   --bs-font-weight-bolder: 700;
 }
+
+h1 {
+  font-family: "Cardo", serif;
+}
