@@ -2,11 +2,12 @@
 :root {
   /* colors */
   --primary-color: #212591;
+  --primary-color-light: #2e3292;
   --secondary-color: #f0faf9;
   --tertiary-color: #b9e6d0;
   --tertiary-color-light: rgb(160, 228, 205);
-  --tertiary-color-light: #f0faf5;
   --distinct-color: #fecda5;
+  --text-color: #131313;
   /* font-size */
   --bs-font-size-xs: 0.87rem;
   --bs-font-size-s: 1rem;
