@@ -1,0 +1,13 @@
+/* Root */
+:root {
+  --color: #2e353f;
+  --color-lighter: #4f5969;
+  --color-background: #faf8ef;
+  --color-background-alt: #ebe4d3;
+  --color-background-dark: #fae7bd;
+  --color-main-dark: #433c2f;
+  --color-main-light: #977736;
+  --color-distinct: #f0a91a;
+  --color-distinct-light: #f5cd7e;
+  --color-highlight: #fcd993;
+}
