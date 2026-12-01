@@ -28,5 +28,6 @@
     "titleBar.inactiveBackground": "#b9e6d099",
     "titleBar.inactiveForeground": "#15202b99"
   },
-  "peacock.color": "#B9E6D0"
+  "peacock.color": "#B9E6D0",
+  "cSpell.words": ["xlight"]
 }
