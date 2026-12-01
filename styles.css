@@ -1,13 +1,20 @@
 /* Root */
 :root {
-  --color: #2e353f;
-  --color-lighter: #4f5969;
-  --color-background: #faf8ef;
-  --color-background-alt: #ebe4d3;
-  --color-background-dark: #fae7bd;
-  --color-main-dark: #433c2f;
-  --color-main-light: #977736;
-  --color-distinct: #f0a91a;
-  --color-distinct-light: #f5cd7e;
-  --color-highlight: #fcd993;
+  --primary-color: #2e3292;
+  --secondary-color: #f0faf5;
+  --tertiary-color: #b9e6d0;
+
+  --bs-font-size-xs: 0.87rem;
+  --bs-font-size-s: 1rem;
+  --bs-font-size-regular: 1.15rem;
+
+  --bs-font-size-x: 1.75rem;
+  --bs-font-size-xl: 2.5rem;
+  --bs-font-size-xxl: 3.5rem;
+
+  --bs-font-weight-xlight: 300;
+  --bs-font-weight-light: 400;
+  --bs-font-weight-regular: 500;
+  --bs-font-weight-bold: 600;
+  --bs-font-weight-bolder: 700;
 }
