@@ -1,17 +1,20 @@
 /* Root */
 :root {
-  --primary-color: #2e3292;
-  --secondary-color: #f0faf5;
+  /* colors */
+  --primary-color: #212591;
+  --secondary-color: #f0faf9;
   --tertiary-color: #b9e6d0;
-
+  --tertiary-color-light: rgb(160, 228, 205);
+  --tertiary-color-light: #f0faf5;
+  --distinct-color: #fecda5;
+  /* font-size */
   --bs-font-size-xs: 0.87rem;
   --bs-font-size-s: 1rem;
   --bs-font-size-regular: 1.15rem;
-
   --bs-font-size-x: 1.75rem;
   --bs-font-size-xl: 2.5rem;
   --bs-font-size-xxl: 3.5rem;
-
+  /* font-weight */
   --bs-font-weight-xlight: 300;
   --bs-font-weight-light: 400;
   --bs-font-weight-regular: 500;
