@@ -78,8 +78,12 @@ h6 {
 /* ----------------------------------------------------------------------------
 
 --------------------------------------------------------------------------- */
+
+.container-fluid.announcement {
+  --bs-gutter-x: 0;
+}
+
 #header {
-  border: 1px solid red;
   position: relative;
   z-index: 2;
   width: 100%;
@@ -90,13 +94,28 @@ h6 {
   pointer-events: auto;
 }
 
-#header .header-announcement-bar-wrapper {
-  border: 2px solid green;
+.header-announcement-bar-dropzone {
+  position: relative;
+  z-index: 3;
+  pointer-events: auto;
+}
 
+.header-announcement-bar-wrapper {
+  border: 2px solid var(--primary-color);
   position: relative;
   top: 0;
   left: 0;
   z-index: 10000;
   text-align: center;
   background-color: var(--primary-color);
+}
+
+.header-announcement-bar-text {
+  padding: 0.2rem 3rem;
+}
+
+.header-announcement-bar-text p {
+  color: var(--color-white);
+  margin-top: 10px;
+  margin-bottom: 10px;
 }
