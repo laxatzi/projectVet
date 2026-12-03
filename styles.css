@@ -149,3 +149,20 @@ h6 {
   justify-content: center;
   gap: 40px;
 }
+
+a.appointment-button-resembling {
+  background-color: var(--primary-color);
+  color: var(--color-white);
+  text-transform: uppercase;
+  font-weight: var(--bs-font-weight-bold);
+  font-size: var(--bs-font-size-xs);
+  padding-inline: 1.2rem;
+  padding-block: 1.3rem;
+  text-decoration: none;
+  border-radius: 40px;
+  border-bottom-right-radius: 6px;
+}
+
+a.appointment-button-resembling:hover {
+  opacity: 0.8;
+}
