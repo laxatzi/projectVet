@@ -6,15 +6,17 @@
   --secondary-color: #778c86;
   --secondary-color-lighter: #a3b1ac;
   --color-white: #faf8f6;
+  --color-beige: #f4f1eb;
   --distinct-color: #b68a3e;
   --text-color: #1f332f;
   /* font-size */
   --bs-font-size-xs: 0.87rem;
   --bs-font-size-s: 1rem;
-  --bs-font-size-regular: 1.15rem;
-  --bs-font-size-x: 1.75rem;
-  --bs-font-size-xl: 2.5rem;
-  --bs-font-size-xxl: 3.5rem;
+  --bs-font-size-regular: 1.12rem;
+  --bs-font-size-x: 1.25rem;
+  --bs-font-size-xl: 1.75rem;
+  --bs-font-size-xxl: 3rem;
+  --bs-font-size-xxxl: 4rem;
   /* font-weight */
   --bs-font-weight-xlight: 300;
   --bs-font-weight-light: 400;
