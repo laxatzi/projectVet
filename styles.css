@@ -19,11 +19,11 @@
   --bs-font-size-xxl: 3rem;
   --bs-font-size-xxxl: 4rem;
   /* font-weight */
-  --bs-font-weight-xlight: 300;
-  --bs-font-weight-light: 400;
-  --bs-font-weight-regular: 500;
+  --bs-font-weight-light: 300;
+  --bs-font-weight-regular: 400;
   --bs-font-weight-bold: 600;
-  --bs-font-weight-bolder: 700;
+
+  --bs-font-light-height: 1.6em;
 }
 
 h1 {
