@@ -25,6 +25,9 @@
   /* line height */
   --bs-font-line-height: 1.6em;
 
+  /* letter spacing */
+  --bs-font-letter-spacing: 0.1em;
+
   /* font family */
   --bs-font-family-sans: "Comfortaa", sans-serif;
   --bs-font-family-serif: "Noto Serif Display", serif;
@@ -70,4 +73,30 @@ h5,
 h6 {
   font-family: var(--bs-font-family-serif), "Segoe UI", Tahoma, Geneva, Verdana,
     sans-serif;
+}
+
+/* ----------------------------------------------------------------------------
+
+--------------------------------------------------------------------------- */
+#header {
+  border: 1px solid red;
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  box-sizing: border-box;
+  padding-top: 2.1vw;
+  padding-bottom: 2.1vw;
+  padding-inline: 6vw;
+  pointer-events: auto;
+}
+
+#header .header-announcement-bar-wrapper {
+  border: 2px solid green;
+
+  position: relative;
+  top: 0;
+  left: 0;
+  z-index: 10000;
+  text-align: center;
+  background-color: var(--primary-color);
 }
