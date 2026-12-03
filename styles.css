@@ -1,13 +1,13 @@
 /* Root */
 :root {
   /* colors */
-  --primary-color: #212591;
-  --primary-color-light: #2e3292;
-  --secondary-color: #f0faf9;
-  --tertiary-color: #b9e6d0;
-  --tertiary-color-light: rgb(160, 228, 205);
-  --distinct-color: #fecda5;
-  --text-color: #131313;
+  --primary-color: #346a6f;
+  --primary-color-light: #87b2b4;
+  --secondary-color: #778c86;
+  --secondary-color-lighter: #a3b1ac;
+  --color-white: #faf8f6;
+  --distinct-color: #b68a3e;
+  --text-color: #1f332f;
   /* font-size */
   --bs-font-size-xs: 0.87rem;
   --bs-font-size-s: 1rem;
@@ -25,4 +25,5 @@
 
 h1 {
   font-family: "Cardo", serif;
+  color: var(--primary-color);
 }
