@@ -22,11 +22,52 @@
   --bs-font-weight-light: 300;
   --bs-font-weight-regular: 400;
   --bs-font-weight-bold: 600;
+  /* line height */
+  --bs-font-line-height: 1.6em;
 
-  --bs-font-light-height: 1.6em;
+  /* font family */
+  --bs-font-family-sans: "Comfortaa", sans-serif;
+  --bs-font-family-serif: "Noto Serif Display", serif;
 }
 
-h1 {
-  font-family: "Cardo", serif;
-  color: var(--primary-color);
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--bs-font-family-sans), Arial, sans-serif;
+  font-weight: var(--bs-font-weight-regular);
+  text-align: left;
+  vertical-align: baseline;
+  line-height: var(--bs-font-line-height);
+  background-color: var(--color-background);
+  -webkit-overflow-scrolling: touch;
+  overflow-x: hidden;
+  overflow-y: auto;
+  position: relative;
+  min-width: 385px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--bs-font-family-serif), "Segoe UI", Tahoma, Geneva, Verdana,
+    sans-serif;
 }
