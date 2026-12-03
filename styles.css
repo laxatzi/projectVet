@@ -57,7 +57,7 @@ body {
   text-align: left;
   vertical-align: baseline;
   line-height: var(--bs-font-line-height);
-  background-color: var(--color-background);
+  background-color: var(--color-white-darker);
   -webkit-overflow-scrolling: touch;
   overflow-x: hidden;
   overflow-y: auto;
@@ -118,4 +118,34 @@ h6 {
   color: var(--color-white);
   margin-top: 10px;
   margin-bottom: 10px;
+}
+
+.navbar {
+  justify-content: start;
+}
+
+.navbar-brand img {
+  max-width: 80px;
+  height: auto;
+}
+
+.navbar-toggler {
+  border: 1px solid green;
+  flex: 1;
+}
+.navbar-collapse {
+  border: 1px solid blue;
+  flex: 3;
+}
+
+.navbar-brand {
+  flex: 2;
+}
+
+.nav-contact {
+  display: flex;
+  flex: 3;
+  border: 1px solid brown;
+  justify-content: center;
+  gap: 40px;
 }
