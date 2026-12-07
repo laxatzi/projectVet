@@ -130,7 +130,6 @@ h6 {
 }
 .navbar-collapse {
   flex: 5;
-  border: 1px solid red;
   justify-content: space-between;
 }
 
@@ -181,7 +180,6 @@ h6 {
 @media screen and (max-width: 1500px) {
   .navbar-collapse {
     flex: 2;
-    border: 1px solid blue;
   }
 
   .navbar-brand {
