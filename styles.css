@@ -168,3 +168,8 @@ a.appointment-button-resembling:hover {
 .nav-item a {
   color: var(--text-color);
 }
+
+.nav-contact--social img {
+  max-width: 60px;
+  height: auto;
+}
