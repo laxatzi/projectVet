@@ -166,3 +166,7 @@ a.appointment-button-resembling {
 a.appointment-button-resembling:hover {
   opacity: 0.8;
 }
+
+.nav-item a {
+  color: var(--text-color);
+}
