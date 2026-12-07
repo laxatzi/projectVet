@@ -125,27 +125,56 @@ h6 {
   justify-content: start;
 }
 
+.navbar-toggler {
+  flex: 1;
+}
+.navbar-collapse {
+  flex: 5;
+  border: 1px solid red;
+  justify-content: space-between;
+}
+
+.navbar-brand {
+  flex: 1;
+}
+
 .navbar-brand img {
   max-width: 200px;
   height: auto;
 }
 
-.navbar-toggler {
-  flex: 1;
-}
-.navbar-collapse {
-  flex: 3;
-}
-
-.navbar-brand {
-  flex: 2;
-}
-
 .nav-contact {
   display: flex;
-  flex: 3;
   justify-content: center;
   gap: 40px;
+}
+
+@media screen and (max-width: 1500px) {
+  .nav-contact {
+    flex: 2;
+  }
+
+  .navbar-collapse {
+    flex: 3;
+    border: 1px solid blue;
+  }
+
+  .navbar-brand {
+    flex: 1;
+  }
+}
+
+@media screen and (max-width: 1100px) {
+  .navbar-brand img {
+    max-width: 170px;
+    height: auto;
+  }
+}
+
+@media (min-width: 576px) {
+  .navbar-expand-sm .navbar-collapse {
+    flex-basis: 0;
+  }
 }
 
 a.appointment-button-resembling {
