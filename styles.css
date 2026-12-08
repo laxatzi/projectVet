@@ -125,6 +125,12 @@ h6 {
   justify-content: start;
 }
 
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+  }
+}
+
 .navbar-collapse {
   flex: 5;
   justify-content: space-between;
@@ -190,9 +196,25 @@ h6 {
   }
 }
 
-@media (min-width: 576px) {
-  .navbar-expand-sm .navbar-collapse {
-    flex-basis: 0;
+@media (max-width: 750px) {
+  a.nav-link {
+    font-size: var(--bs-font-size-x);
+    font-weight: var(--bs-font-weight-bold);
+  }
+
+  .navbar-collapse {
+    margin-block: 30px;
+  }
+
+  .nav-contact {
+    margin-top: 20px;
+  }
+
+  .navbar-brand img {
+    max-width: 220px;
+    height: auto;
+    display: block;
+    margin-left: 15px;
   }
 }
 
@@ -229,6 +251,14 @@ a.appointment-button-resembling:hover {
   }
 }
 
+@media screen and (max-width: 750px) {
+  a.appointment-button-resembling {
+    font-size: var(--bs-font-size-xs);
+    padding-inline: 1.2rem;
+    padding-block: 1.3rem;
+  }
+}
+
 .nav-item a {
   color: var(--text-color);
 }
@@ -241,5 +271,11 @@ a.appointment-button-resembling:hover {
 @media screen and (max-width: 992px) {
   .nav-contact--social img {
     max-width: 50px;
+  }
+}
+
+@media screen and (max-width: 750px) {
+  .nav-contact--social img {
+    max-width: 70px;
   }
 }
