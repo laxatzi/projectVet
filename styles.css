@@ -289,3 +289,7 @@ a.appointment-button-resembling:hover {
 Hero
 
 --------------------------------------------------------------------------- */
+.hero {
+  border: 1px solid red;
+  margin: 0 auto;
+}
