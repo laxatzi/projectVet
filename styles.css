@@ -229,15 +229,22 @@ a.appointment-button-resembling {
   text-transform: uppercase;
   font-weight: var(--bs-font-weight-bold);
   font-size: var(--bs-font-size-xs);
-  padding-inline: 1.2rem;
-  padding-block: 1.3rem;
   text-decoration: none;
   border-radius: 40px;
-  border-bottom-right-radius: 6px;
+  padding-inline: 1.2rem;
+  padding-block: 1.3rem;
 }
 
 a.appointment-button-resembling:hover {
   opacity: 0.8;
+}
+
+a.appointment-button-resembling-right {
+  border-bottom-right-radius: 6px;
+}
+
+a.appointment-button-resembling-left {
+  border-top-left-radius: 6px;
 }
 
 @media screen and (max-width: 992px) {
@@ -290,6 +297,10 @@ Hero
 
 --------------------------------------------------------------------------- */
 .hero {
-  border: 1px solid red;
   margin: 0 auto;
+}
+
+.subhead {
+  letter-spacing: 0.08em !important;
+  color: var(--primary-color);
 }
