@@ -33,6 +33,38 @@
   --bs-font-family-serif: "Noto Serif Display", serif;
 }
 
+.text-white {
+  color: var(--color-white);
+}
+
+.bg-white {
+  background-color: var(--color-white);
+}
+
+.text-primary-custom {
+  color: var(--primary-color);
+}
+
+.bg-primary-custom {
+  background-color: var(--primary-color);
+}
+
+.text-color {
+  color: var(--text-color);
+}
+
+.bg-dark-color {
+  background-color: var(--text-color);
+}
+
+.text-distinct {
+  color: var(--distinct-color);
+}
+
+.bg-distinct {
+  background-color: var(--distinct-color);
+}
+
 *,
 *:before,
 *:after {
@@ -224,8 +256,6 @@ main {
 }
 
 a.appointment-button-resembling {
-  background-color: var(--primary-color);
-  color: var(--color-white);
   text-transform: uppercase;
   font-weight: var(--bs-font-weight-bold);
   font-size: var(--bs-font-size-xs);
