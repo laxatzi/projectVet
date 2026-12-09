@@ -334,3 +334,7 @@ Hero
   letter-spacing: 0.08em !important;
   color: var(--primary-color);
 }
+
+.hero-intro {
+  margin-bottom: 50px;
+}
