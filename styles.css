@@ -296,11 +296,11 @@ a.appointment-button-resembling-left {
   }
 }
 
-@media screen and (max-width: 871px) {
+@media screen and (max-width: 895px) {
   a.appointment-button-resembling {
-    font-size: 0.71rem;
-    padding-inline: 0.95rem;
-    padding-block: 1.02rem;
+    font-size: 0.58rem;
+    padding-inline: 0.8rem;
+    padding-block: 0.9rem;
   }
 }
 
