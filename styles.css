@@ -411,6 +411,40 @@ Hero
   }
 }
 
+/* Decorative leaf shapes */
+.leaf {
+  position: absolute;
+  display: block;
+  border-radius: 100% 0 100% 0;
+  transform: rotate(-65deg);
+}
+
+.leaf-one {
+  top: 0;
+  left: -3%;
+  width: 2.25rem;
+  height: 2.25rem;
+  background: var(--distinct-color);
+}
+
+.leaf-two {
+  top: 3%;
+  left: 1%;
+  width: 4rem;
+  height: 2rem;
+  background: #234b42;
+  transform: rotate(-22deg);
+}
+
+.leaf-three {
+  top: 12%;
+  left: 1%;
+  width: 3.59rem;
+  height: 1.8rem;
+  background: #3e7a72;
+  transform: rotate(42deg);
+}
+
 .img-thumbnail {
   padding: 0.25rem;
   background-color: var(--color-white-dark);
