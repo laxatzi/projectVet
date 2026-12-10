@@ -9,6 +9,7 @@
   --color-white-dark: #f4f1eb;
   --color-white-darker: #f5f3ed;
   --distinct-color: #b68a3e;
+  --distinct-color-dark: #664f24;
   --text-color: #1f332f;
   /* font-size */
   --bs-font-size-xs: 0.87rem;
@@ -63,6 +64,10 @@
 
 .bg-distinct {
   background-color: var(--distinct-color);
+}
+
+.bg-distinct--dark {
+  background-color: var(--distinct-color-dark);
 }
 
 *,
@@ -193,7 +198,7 @@ picture {
 }
 
 .navbar-brand img {
-  max-width: 200px;
+  max-width: 250px;
   height: auto;
 }
 
@@ -222,7 +227,7 @@ picture {
 @media screen and (max-width: 768px) {
   .navbar-brand img {
     display: flex;
-    max-width: 200px;
+    max-width: 250px;
   }
 }
 
