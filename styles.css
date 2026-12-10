@@ -346,3 +346,13 @@ Hero
 .hero-intro {
   margin-bottom: 50px;
 }
+
+.hero-image {
+  overflow: hidden;
+  clip-path: none;
+  -webkit-clip-path: none;
+  border-top-left-radius: 100px;
+  border-top-right-radius: 800px;
+  border-bottom-left-radius: 800px;
+  border-bottom-right-radius: 800px;
+}
