@@ -395,3 +395,14 @@ Hero
   */
   object-position: 48% center;
 }
+
+/* A slightly smaller composition on narrow screens */
+@media (max-width: 480px) {
+  .hero {
+    padding: 2rem 1rem;
+  }
+
+  .hero-art {
+    width: 100%;
+  }
+}
