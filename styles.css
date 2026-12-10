@@ -381,3 +381,17 @@ Hero
   */
   border-radius: 8% 58% 50% 42% / 7% 46% 52% 40%;
 }
+
+/* Make the image cover the frame, like background-size: cover */
+.photo-shape img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+
+  /*
+    Move this until the important people/subjects are well framed.
+    First value = horizontal position, second = vertical position.
+  */
+  object-position: 48% center;
+}
