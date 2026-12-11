@@ -133,8 +133,7 @@ picture {
   z-index: 2;
   width: 100%;
   box-sizing: border-box;
-  padding-top: 1.5vw;
-  padding-bottom: 1.5vw;
+  padding-block: 0px;
   padding-inline: 6vw;
   pointer-events: auto;
   background-color: var(--color-white);
@@ -198,11 +197,11 @@ picture {
 }
 
 .navbar-brand img {
-  max-width: 250px;
+  max-width: 130px;
   height: auto;
 }
 
-@media screen and (max-width: 1100px) {
+/* @media screen and (max-width: 1100px) {
   .navbar-brand img {
     max-width: 170px;
   }
@@ -216,7 +215,7 @@ picture {
   .navbar-brand img {
     max-width: 130px;
   }
-}
+} */
 
 @media screen and (max-width: 831px) {
   .navbar-brand img {
@@ -227,7 +226,7 @@ picture {
 @media screen and (max-width: 768px) {
   .navbar-brand img {
     display: flex;
-    max-width: 250px;
+    max-width: 200px;
   }
 }
 
@@ -272,6 +271,10 @@ picture {
     height: auto;
     display: block;
     margin-left: 15px;
+  }
+
+  button.navbar-toggler {
+    margin-top: 20px;
   }
 }
 
