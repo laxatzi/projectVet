@@ -417,11 +417,13 @@ Hero
 
 /* A slightly smaller composition on narrow screens */
 @media (max-width: 480px) {
-  .hero {
+  .hero,
+  .services {
     padding: 2rem 1rem;
   }
 
-  .hero-art {
+  .hero-art,
+  .service-box {
     width: 100%;
   }
 }
