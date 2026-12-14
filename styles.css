@@ -383,6 +383,25 @@ Hero
   aspect-ratio: 0.95;
 }
 
+@media (max-width: 1150px) {
+  .service-box {
+    width: min(100%, 280px);
+  }
+}
+
+@media (max-width: 900px) {
+  .service-box {
+    width: min(100%, 240px);
+  }
+}
+
+@media (max-width: 760px) {
+  .service-box {
+    width: 80vw;
+    height: 23vh;
+  }
+}
+
 /* The dark shape visible behind the photograph */
 .back-blob {
   position: absolute;
@@ -433,8 +452,7 @@ Hero
     padding: 2rem 1rem;
   }
 
-  .hero-art,
-  .service-box {
+  .hero-art {
     width: 100%;
   }
 }
