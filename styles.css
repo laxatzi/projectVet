@@ -116,6 +116,11 @@ main {
   padding-block: 70px;
 }
 
+.row main {
+  padding-right: 0;
+  padding-left: 0;
+}
+
 picture {
   border: 0;
 }
