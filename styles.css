@@ -447,10 +447,10 @@ Hero
 }
 
 .paw-3 {
-  top: -25%;
-  left: -18%;
+  top: 8%;
+  left: -5%;
   position: relative;
-  z-index: -99;
+  z-index: -79;
 }
 
 .leaf-one {
