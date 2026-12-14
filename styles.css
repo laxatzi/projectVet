@@ -427,6 +427,32 @@ Hero
   transform: rotate(-65deg);
 }
 
+.paws {
+  position: absolute;
+  z-index: -99;
+}
+
+.paw-1 {
+  top: 0;
+  left: -3%;
+  position: relative;
+  z-index: -99;
+}
+
+.paw-2 {
+  top: 3%;
+  left: -10%;
+  position: relative;
+  z-index: -89;
+}
+
+.paw-3 {
+  top: -25%;
+  left: -18%;
+  position: relative;
+  z-index: -99;
+}
+
 .leaf-one {
   top: 0;
   left: -3%;
@@ -451,42 +477,6 @@ Hero
   height: 1.8rem;
   background: #3e7a72;
   transform: rotate(42deg);
-}
-
-/* Decorative paw shapes */
-
-.cat-paw-pad {
-  position: relative;
-  width: 100px;
-  height: 90px;
-}
-
-.cat-paw-pad:before,
-.cat-paw-pad:after {
-  position: absolute;
-  content: "";
-  top: 0;
-  left: -150px;
-  width: 30px;
-  height: 40px;
-  background-color: var(--primary-color);
-  border-radius: 50%;
-  transform: rotate(45deg);
-  transform-origin: 0 100%;
-}
-
-.cat-paw-pad:after {
-  left: -125px;
-  transform: rotate(-45deg);
-  transform-origin: 100% 100%;
-}
-
-.cat-paw-prints {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  box-shadow: 80px 35px brown, 40px 60px brown, 130px 35px brown,
-    170px 60px brown;
 }
 
 .img-thumbnail {
