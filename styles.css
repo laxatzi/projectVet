@@ -345,7 +345,8 @@ a.appointment-button-resembling-left {
 Hero
 
 --------------------------------------------------------------------------- */
-.hero {
+.hero,
+.services {
   margin: 0 auto;
   max-width: 1300px;
 }
@@ -362,6 +363,12 @@ Hero
 .hero-art {
   position: relative;
   width: min(100%, 540px);
+  aspect-ratio: 0.95;
+}
+
+.service-box {
+  position: relative;
+  width: min(100%, 350px);
   aspect-ratio: 0.95;
 }
 
