@@ -360,6 +360,7 @@ Hero
   border: 1px solid red;
   margin-top: 100px;
   background-color: var(--primary-color);
+  padding-block: 125px;
 }
 
 .subhead {
