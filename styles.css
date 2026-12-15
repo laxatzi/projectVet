@@ -352,15 +352,13 @@ Hero
 --------------------------------------------------------------------------- */
 .hero,
 .services {
-  margin: 0 auto;
+  margin: 0 auto 50px;
   max-width: 1300px;
 }
 
 #services {
-  border: 1px solid red;
-  margin-top: 100px;
   background-color: var(--primary-color);
-  padding-block: 125px;
+  padding-block: 85px;
 }
 
 .subhead {
