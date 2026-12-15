@@ -398,7 +398,13 @@ Hero
 @media (max-width: 760px) {
   .service-box {
     width: 80vw;
-    height: 23vh;
+    height: 40vh;
+  }
+}
+
+@media (max-width: 550px) {
+  .service-box {
+    height: 43vh;
   }
 }
 
@@ -553,4 +559,10 @@ Hero
 
 .the-service {
   max-height: 160px;
+}
+
+@media (max-width: 870px) {
+  .learn-more .appointment-button-resembling {
+    font-size: 0.8rem;
+  }
 }
