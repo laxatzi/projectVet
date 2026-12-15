@@ -358,7 +358,12 @@ Hero
 
 #services {
   background-color: var(--primary-color);
-  padding-block: 85px;
+  padding-block: 75px;
+}
+@media screen and (max-width: 750px) {
+  #services {
+    padding-bottom: 25px;
+  }
 }
 
 .subhead {
@@ -496,6 +501,13 @@ Hero
   z-index: -79;
 }
 
+.paw-4 {
+  top: 33%;
+  left: -1%;
+  z-index: -79;
+  position: absolute;
+}
+
 .leaf-one {
   top: 0;
   left: -3%;
@@ -542,6 +554,7 @@ Hero
   display: flex;
   justify-content: center;
   align-items: center;
+  border: 1px solid red;
 }
 
 @media (max-width: 992px) {
@@ -552,7 +565,7 @@ Hero
 
 @media (max-width: 760px) {
   .learn-more {
-    margin-top: 1rem;
+    margin-top: 2rem;
   }
 }
 
