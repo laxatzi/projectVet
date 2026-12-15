@@ -531,3 +531,26 @@ Hero
     margin-left: 5.33333333%;
   }
 }
+
+.learn-more {
+  margin-top: 4.75rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 992px) {
+  .learn-more {
+    margin-top: 6rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .learn-more {
+    margin-top: 1rem;
+  }
+}
+
+.the-service {
+  max-height: 160px;
+}
