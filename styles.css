@@ -116,6 +116,12 @@ main {
   padding-block: 70px;
 }
 
+.row main .hero {
+  padding-right: 25px;
+  padding-left: 25px;
+  padding-bottom: 50px;
+}
+
 .row main {
   padding-right: 0;
   padding-left: 0;
@@ -408,7 +414,7 @@ Hero
 
 @media (max-width: 550px) {
   .service-box {
-    height: 43vh;
+    height: 42vh;
   }
 }
 
@@ -502,10 +508,23 @@ Hero
 }
 
 .paw-4 {
-  top: 33%;
+  top: 38%;
   left: -1%;
   z-index: -79;
   position: absolute;
+}
+
+@media (max-width: 992px) {
+  .paw-4 {
+    top: 44%;
+    left: -10%;
+  }
+}
+
+@media (max-width: 760px) {
+  .paw-4 {
+    display: none;
+  }
 }
 
 .leaf-one {
@@ -554,7 +573,6 @@ Hero
   display: flex;
   justify-content: center;
   align-items: center;
-  border: 1px solid red;
 }
 
 @media (max-width: 992px) {
