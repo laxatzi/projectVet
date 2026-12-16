@@ -497,6 +497,28 @@ Hero
   object-position: 49% center;
 }
 
+.photo-shape-portrait {
+  position: absolute;
+  top: 0;
+  left: 5%;
+  width: 76%;
+  height: 94%;
+  overflow: hidden;
+  /*
+    Four corner values, then four vertical-radius values.
+
+    This uneven combination creates an organic,
+    nearly circular shape instead of a standard rounded rectangle.
+  */
+  border-radius: 100% 100% 4% 4% / 100% 100% 4% 4%;
+}
+
+@media (max-width: 760px) {
+  .photo-shape-portrait {
+    width: 90%;
+  }
+}
+
 /* A slightly smaller composition on narrow screens */
 @media (max-width: 480px) {
   .hero,
