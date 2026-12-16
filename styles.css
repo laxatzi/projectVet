@@ -357,7 +357,8 @@ Hero
 
 --------------------------------------------------------------------------- */
 .hero,
-.services {
+.services,
+.meetVet {
   margin: 0 auto 50px;
   max-width: 1300px;
 }
@@ -366,6 +367,11 @@ Hero
   background-color: var(--primary-color);
   padding-block: 75px;
 }
+
+#meetVet {
+  padding-block: 125px;
+}
+
 @media screen and (max-width: 750px) {
   #services {
     padding-bottom: 25px;
