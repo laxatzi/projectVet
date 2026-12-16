@@ -375,7 +375,7 @@ Hero
 /* A window that hides the excess parts of the oversized waves */
 .top-waves {
   position: relative;
-  height: 75px;
+  height: 65px;
   overflow: hidden;
   background: transparent;
 }
@@ -387,19 +387,19 @@ Hero
 */
 .wave {
   position: absolute;
-  left: -5%;
+  left: -15%;
   width: 130%;
   bottom: -1px;
 
-  border-radius: 50% 50% 0 0 / 10% 100% 0 0;
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
 }
 
 /* The first muted-green layer */
 .wave--back {
-  height: 60px;
-  bottom: -45px;
+  height: 110px;
+  bottom: -60px;
   background: var(--primary-color);
-  transform: rotate(2deg);
+  transform: rotate(3deg);
 }
 
 .subhead {
