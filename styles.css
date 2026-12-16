@@ -654,3 +654,8 @@ Hero
     font-size: 0.8rem;
   }
 }
+
+.bg-image img {
+  max-width: 150vw;
+  max-height: auto;
+}
