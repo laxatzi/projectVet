@@ -372,6 +372,36 @@ Hero
   }
 }
 
+/* A window that hides the excess parts of the oversized waves */
+.top-waves {
+  position: relative;
+  height: 75px;
+  overflow: hidden;
+  background: transparent;
+}
+
+/*
+  Each wave is a huge ellipse-like shape.
+  The lower part continues below the visible area,
+  making it look like a curved section boundary.
+*/
+.wave {
+  position: absolute;
+  left: -5%;
+  width: 130%;
+  bottom: -1px;
+
+  border-radius: 50% 50% 0 0 / 10% 100% 0 0;
+}
+
+/* The first muted-green layer */
+.wave--back {
+  height: 60px;
+  bottom: -45px;
+  background: var(--primary-color);
+  transform: rotate(2deg);
+}
+
 .subhead {
   letter-spacing: 0.08em !important;
   color: var(--primary-color);
