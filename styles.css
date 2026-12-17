@@ -708,9 +708,9 @@ Hero
   margin-top: -40vh;
 
   min-height: 100vh;
-  padding: clamp(4rem, 6vw, 8rem) 1.5rem 5rem;
+  min-width: 100vw;
+  padding: clamp(4rem, 6vw, 8rem) 1.5rem 0.5rem;
   background: var(--primary-color);
-  color: white;
   color: black;
 }
 
@@ -733,6 +733,9 @@ Hero
   z-index: 1;
   width: min(100%, 680px);
   margin-inline: auto;
+}
+
+@media (max-width: 870px) {
 }
 
 .accordion {
@@ -760,7 +763,7 @@ Hero
 
 .accordion-label:hover,
 .accordion-label:focus {
-  background-color: var(--primary-color);
+  background-color: var(--primary-color-light);
   outline: none;
 }
 
@@ -779,6 +782,11 @@ Hero
 .accordion-input:checked ~ .accordion-content {
   max-height: 500px; /* Adjust max-height to fit content */
   padding: 1em;
+}
+
+.accordion-input:checked ~ .accordion-label {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
 }
 
 /* Plus/minus icon */
