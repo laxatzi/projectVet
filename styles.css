@@ -369,7 +369,7 @@ Hero
 }
 
 #meetVet {
-  padding-block: 125px;
+  padding-top: 125px;
 }
 
 @media screen and (max-width: 750px) {
@@ -658,4 +658,75 @@ Hero
 .bg-image img {
   max-width: 150vw;
   max-height: auto;
+}
+
+/* ----------------------------------------------------------------------------
+  IMAGE SECTION
+--------------------------------------------------------------------------- */
+
+/*
+  This must be taller than the viewport.
+  Its height determines how long the image remains "fixed."
+*/
+.image-scene {
+  position: relative;
+  z-index: 0;
+  height: 150vh;
+}
+
+/* The image stays in place while .image-scene scrolls past */
+.image-scene__media {
+  position: sticky;
+  top: 0;
+
+  height: 100vh;
+  height: 100svh; /* Better behavior with mobile browser bars */
+
+  background-image: linear-gradient(rgb(7 37 34 / 12%), rgb(7 37 34 / 12%)),
+    url("images/vets-taking-care-pets-small.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/*
+  This section overlaps the image from below.
+  Its opaque background hides the image as the user scrolls.
+*/
+.spay-section {
+  position: relative;
+  z-index: 1;
+
+  /*
+    A negative margin pulls this section upward over the image scene.
+    Increase the number for less image visible initially.
+  */
+  margin-top: -40vh;
+
+  min-height: 100vh;
+  padding: clamp(4rem, 6vw, 8rem) 1.5rem 5rem;
+  background: var(--primary-color);
+  color: white;
+  color: black;
+}
+
+/* Optional: the curved top edge, similar to your example */
+.spay-section::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: -4rem;
+  left: -10%;
+  width: 120%;
+  height: 8rem;
+  background: var(--primary-color);
+
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+}
+
+.spay-section__content {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 680px);
+  margin-inline: auto;
 }
