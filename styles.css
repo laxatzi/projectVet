@@ -706,7 +706,6 @@ Hero
     Increase the number for less image visible initially.
   */
   margin-top: -40vh;
-
   min-height: 100vh;
   min-width: 100vw;
   padding: clamp(4rem, 6vw, 8rem) 1.5rem 0.5rem;
@@ -735,7 +734,14 @@ Hero
   margin-inline: auto;
 }
 
-@media (max-width: 870px) {
+.accordion-wrapper {
+  margin-top: 10vh;
+}
+
+@media (max-width: 960px) {
+  .spay-section {
+    padding-inline: 10%;
+  }
 }
 
 .accordion {
