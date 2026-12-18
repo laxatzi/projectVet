@@ -566,7 +566,7 @@ Hero
 }
 
 .paw-4 {
-  top: 38%;
+  top: 50%;
   left: -1%;
   z-index: -79;
   position: absolute;
@@ -583,6 +583,19 @@ Hero
   .paw-4 {
     display: none;
   }
+}
+
+.kitty-face-light {
+  z-index: -79;
+  position: absolute;
+  top: 50%;
+  left: -200%;
+  transform: rotate(90deg);
+  margin-left: 10px;
+}
+
+.kitty-face-light img {
+  max-width: 100px;
 }
 
 .leaf-one {
@@ -697,6 +710,7 @@ Hero
   This section overlaps the image from below.
   Its opaque background hides the image as the user scrolls.
 */
+
 .spay-section {
   position: relative;
   z-index: 1;
@@ -706,8 +720,8 @@ Hero
     Increase the number for less image visible initially.
   */
   margin-top: -40vh;
-  min-height: 100vh;
-  min-width: 100vw;
+  width: 100%;
+  min-height: 50vh;
   padding: clamp(4rem, 6vw, 8rem) 1.5rem 0.5rem;
   background: var(--primary-color);
   color: black;
@@ -730,8 +744,6 @@ Hero
 .spay-section__content {
   position: relative;
   z-index: 1;
-  width: min(100%, 680px);
-  margin-inline: auto;
 }
 
 .accordion-wrapper {
@@ -777,7 +789,7 @@ Hero
   max-height: 0;
   overflow: hidden;
   padding: 0 1em;
-  background-color: #f0f4f8;
+  background-color: var(--color-white-dark);
   border-radius: 0 0 6px 6px;
   transition: max-height 0.35s ease, padding 0.35s ease;
   font-size: 1rem;
