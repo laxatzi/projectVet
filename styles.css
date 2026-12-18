@@ -588,14 +588,23 @@ Hero
 .kitty-face-light {
   z-index: -79;
   position: relative;
-  top: 50%;
-  left: -232%;
+  top: 18%;
+  left: -32%;
   transform: rotate(90deg);
-  margin-left: 10px;
+}
+
+@media (max-width: 992px) {
+  .kitty-face-light {
+    top: -17%;
+    left: -2%;
+    transform: rotate(0deg);
+    border-bottom: 1px solid var(--primary-color-light);
+  }
 }
 
 .kitty-face-light img {
-  max-width: 100px;
+  max-width: 90px;
+  max-height: 90px;
 }
 
 .leaf-one {
