@@ -347,7 +347,8 @@ Hero
 --------------------------------------------------------------------------- */
 .hero,
 .services,
-.meetVet {
+.meetVet,
+.difference {
   margin: 0 auto 50px;
   max-width: 1300px;
 }
@@ -441,6 +442,11 @@ Hero
   .service-box {
     height: 42vh;
   }
+}
+
+.service-icon img {
+  width: 60px;
+  height: 60px;
 }
 
 /* The dark shape visible behind the photograph */
@@ -842,4 +848,34 @@ Hero
   .accordion-label::after {
     font-size: 1.2rem;
   }
+}
+
+/* ----------------------------------------------------------------------------
+  DIFFERENCE SECTION
+--------------------------------------------------------------------------- */
+
+.difference {
+  border: 1px solid red;
+  padding: 50px;
+}
+
+.diff-points {
+  border: 1px solid green;
+}
+
+.diff-points-row {
+  border: 1px solid brown;
+}
+
+.diff-intro {
+  border: 1px solid blue;
+}
+
+.diff-point {
+  border: 1px solid orange;
+}
+
+.diff-points img {
+  width: 80px;
+  height: auto;
 }
