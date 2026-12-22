@@ -887,3 +887,27 @@ Hero
   height: auto;
   border-radius: var(--bs-border-radius-xxl);
 }
+
+@media (max-width: 1300px) {
+  .monthly-image img {
+    width: 600px;
+  }
+}
+
+@media (max-width: 1190px) {
+  .monthly-image img {
+    width: 50em;
+  }
+}
+
+@media (max-width: 760px) {
+  .monthly-image img {
+    width: 35em;
+  }
+}
+
+@media (max-width: 550px) {
+  .monthly-image img {
+    width: 25em;
+  }
+}
