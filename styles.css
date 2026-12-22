@@ -871,21 +871,27 @@ Hero
   margin-right: 10px;
 }
 
-.monthly-plan--wrapper {
+.monthly-plan--section {
   background-color: var(--primary-color);
 }
 
 .monthly-plan {
   display: flex;
-  align-items: start;
   justify-content: center;
   flex-direction: column;
+  border: 1px solid yellow;
 }
 
 .monthly-image img {
   width: 850px;
   height: auto;
   border-radius: var(--bs-border-radius-xxl);
+}
+
+@media (max-width: 1500px) {
+  .monthly-image img {
+    width: 700px;
+  }
 }
 
 @media (max-width: 1300px) {
