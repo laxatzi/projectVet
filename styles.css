@@ -143,6 +143,10 @@ picture {
   color: var(--text-color);
 }
 
+li {
+  margin-bottom: 7px;
+}
+
 /* ----------------------------------------------------------------------------
   HEADER
 --------------------------------------------------------------------------- */
@@ -867,8 +871,15 @@ Hero
   margin-right: 10px;
 }
 
-.monthly-plan {
+.monthly-plan--wrapper {
   background-color: var(--primary-color);
+}
+
+.monthly-plan {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  flex-direction: column;
 }
 
 .monthly-image img {
