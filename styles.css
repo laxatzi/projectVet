@@ -874,6 +874,5 @@ Hero
 .monthly-image img {
   width: 850px;
   height: auto;
-  border-radius: var(--bs-border-radius);
-  border-radius: 25px;
+  border-radius: var(--bs-border-radius-xxl);
 }
